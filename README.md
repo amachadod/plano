@@ -5,7 +5,7 @@
 **Who it's for:** media planners, account managers and small business owners who need a quick answer to "what will this budget get us in this country?"
 Split a campaign budget across Meta, Google Search, YouTube, TikTok, LinkedIn and Pinterest, forecast what it can buy in the country you're targeting, and compare the same plan across markets.
 
-👉 **Live demo:** **[amachadod.github.io/plano](https://amachadod.github.io/plano/)**
+👉 **Live demo:** [open Plano in Oficio](https://amachadod.github.io/oficio/#plano)
 
 *Concept project by Alberto Machado Domínguez. Built to show how I approach media planning and budgeting for clients.*
 
@@ -69,7 +69,7 @@ Advertising and PR graduate (Universidad Complutense de Madrid) with experience 
 
 MIT
 
-See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
+Part of [Oficio](https://amachadod.github.io/oficio/), nine tools that work together.
 
 ---
 Built by Alberto Machado Domínguez · [albertomachdom@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com)
