@@ -51,7 +51,7 @@ ROAS         = conversions × value per conversion ÷ budget
 
 ## Tech
 
-A single, dependency-free HTML file (HTML, CSS and vanilla JavaScript). It works offline, adapts to mobile and supports light and dark mode. Inputs are saved in the browser with `localStorage`.
+A single, dependency-free HTML file (HTML, CSS and vanilla JavaScript). It adapts to mobile. The Oficio look (font and colours) loads from the Oficio website. Inputs are saved in the browser with `localStorage`.
 
 ## Run it
 
